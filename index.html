@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Meus Gastos</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <main>
+    <h1>Meus Gastos</h1>
+    <p>Controle simples das suas despesas.</p>
+
+    <section class="box">
+      <h2>Total gasto</h2>
+      <strong id="total">R$ 0,00</strong>
+    </section>
+
+    <section class="box">
+      <h2>Adicionar gasto</h2>
+      <form id="form">
+        <input type="hidden" id="editando">
+        <label for="descricao">Descrição</label>
+        <input id="descricao" required maxlength="60" placeholder="Ex.: Almoço">
+
+        <label for="valor">Valor (R$)</label>
+        <input id="valor" type="number" min="0.01" step="0.01" required placeholder="Ex.: 25,00">
+
+        <label for="categoria">Categoria</label>
+        <select id="categoria" required>
+          <option value="">Escolha</option>
+          <option>Alimentação</option>
+          <option>Transporte</option>
+          <option>Contas</option>
+          <option>Lazer</option>
+          <option>Outros</option>
+        </select>
+
+        <p id="mensagem" role="alert"></p>
+        <button id="salvar">Adicionar</button>
+        <button type="button" id="cancelar" hidden>Cancelar</button>
+      </form>
+    </section>
+
+    <section class="box">
+      <h2>Lista de gastos</h2>
+      <label for="busca">Buscar</label>
+      <input id="busca" placeholder="Digite uma descrição">
+      <label for="filtro">Filtrar categoria</label>
+      <select id="filtro">
+        <option value="">Todas</option>
+        <option>Alimentação</option>
+        <option>Transporte</option>
+        <option>Contas</option>
+        <option>Lazer</option>
+        <option>Outros</option>
+      </select>
+      <ul id="lista"></ul>
+      <p id="vazio">Nenhum gasto cadastrado.</p>
+    </section>
+  </main>
+</body>
+</html>

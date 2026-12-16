@@ -1,0 +1,49 @@
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  padding: 20px;
+  background: #f2f5f2;
+  color: #222;
+  font-family: Arial, sans-serif;
+}
+main { max-width: 600px; margin: auto; }
+h1 { color: #236b45; margin-bottom: 5px; }
+h2 { font-size: 18px; margin-top: 0; }
+.box {
+  background: white;
+  padding: 18px;
+  margin: 16px 0;
+  border-radius: 10px;
+  border: 1px solid #ddd;
+}
+#total { color: #236b45; font-size: 25px; }
+label { display: block; margin: 12px 0 5px; }
+input, select {
+  width: 100%;
+  padding: 11px;
+  border: 1px solid #bbb;
+  border-radius: 6px;
+  font-size: 15px;
+}
+button {
+  margin-top: 12px;
+  padding: 10px 14px;
+  border: 0;
+  border-radius: 6px;
+  background: #236b45;
+  color: white;
+  cursor: pointer;
+}
+button.secundario { background: #777; }
+button.excluir { background: #b33; margin-left: 5px; }
+li {
+  padding: 12px 0;
+  border-bottom: 1px solid #ddd;
+  line-height: 1.6;
+}
+#mensagem { color: #b33; min-height: 18px; }
+#vazio { color: #777; }
+@media (max-width: 375px) {
+  body { padding: 12px; }
+  .box { padding: 14px; }
+}
