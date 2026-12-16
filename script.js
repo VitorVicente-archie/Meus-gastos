@@ -113,3 +113,4 @@ document.querySelector("#cancelar").addEventListener("click", () => {
 document.querySelector("#busca").addEventListener("input", mostrarGastos);
 document.querySelector("#filtro").addEventListener("change", mostrarGastos);
 mostrarGastos();
+.
