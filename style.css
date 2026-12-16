@@ -10,7 +10,7 @@ main { max-width: 600px; margin: auto; }
 h1 { color: #236b45; margin-bottom: 5px; }
 h2 { font-size: 18px; margin-top: 0; }
 .box {
-  background: white;
+  background: black;
   padding: 18px;
   margin: 16px 0;
   border-radius: 10px;
